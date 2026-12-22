@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:34:26Z",
-  "count": 40,
+  "generatedAt": "2026-12-22T07:36:04Z",
+  "count": 41,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -876,6 +876,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E13 Green Card/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E13%20Green%20Card/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E14 Out of the Frying Pan",
+      "folder": "Dinosaurs.S03E14 Out of the Frying Pan",
+      "title": "S03E14 - Out of the Frying Pan",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E14 Out of the Frying Pan/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E14%20Out%20of%20the%20Frying%20Pan/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E14 Out of the Frying Pan/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E14%20Out%20of%20the%20Frying%20Pan/thumb.jpg",
+      "duration": 1392.59,
+      "durationLabel": "23:13",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 322.53,
+      "createdAt": "2026-12-22T07:34:58Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E14 Out of the Frying Pan/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E14%20Out%20of%20the%20Frying%20Pan/subs/default.vtt",
           "default": true
         }
       ]
