@@ -1,0 +1,34 @@
+{
+  "repo": {
+    "owner": "agusjuliyanto10",
+    "name": "dino",
+    "branch": "main",
+    "pagesUrl": "https://agusjuliyanto10.github.io/dino/",
+    "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
+    "githubUrl": "https://github.com/agusjuliyanto10/dino"
+  },
+  "generatedAt": "2026-12-22T06:28:52Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
+      "folder": "Dinosaurs.S01E01 The Mighty Megalosaurus",
+      "title": "S01E01 - The Mighty Megalosaurus",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S01E01 The Mighty Megalosaurus/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S01E01%20The%20Mighty%20Megalosaurus/index.m3u8",
+      "thumbnail": "Dinosaurs.S01E01 The Mighty Megalosaurus/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S01E01%20The%20Mighty%20Megalosaurus/thumb.jpg",
+      "duration": 1434.7,
+      "durationLabel": "23:55",
+      "segments": 143,
+      "fileCount": 146,
+      "sizeMB": 150.41,
+      "createdAt": "2026-12-22T06:27:57Z"
+    }
+  ],
+  "sortOrder": "asc"
+}
