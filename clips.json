@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:52:41Z",
-  "count": 51,
+  "generatedAt": "2026-12-22T07:54:23Z",
+  "count": 52,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1195,6 +1195,35 @@
           "label": "Default",
           "src": "Dinosaurs.S04E03 The Greatest Story Ever Sold/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E03%20The%20Greatest%20Story%20Ever%20Sold/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S04E04 Driving Miss Ethyl",
+      "folder": "Dinosaurs.S04E04 Driving Miss Ethyl",
+      "title": "S04E04 - Driving Miss Ethyl",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S04E04 Driving Miss Ethyl/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E04%20Driving%20Miss%20Ethyl/index.m3u8",
+      "thumbnail": "Dinosaurs.S04E04 Driving Miss Ethyl/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E04%20Driving%20Miss%20Ethyl/thumb.jpg",
+      "duration": 1408.74,
+      "durationLabel": "23:29",
+      "segments": 141,
+      "fileCount": 145,
+      "sizeMB": 280.86,
+      "createdAt": "2026-12-22T07:53:14Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S04E04 Driving Miss Ethyl/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E04%20Driving%20Miss%20Ethyl/subs/default.vtt",
           "default": true
         }
       ]
