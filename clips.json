@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:39:26Z",
-  "count": 43,
+  "generatedAt": "2026-12-22T07:41:04Z",
+  "count": 44,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -963,6 +963,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E16 Honey, I Miss the Kids/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E16%20Honey%2C%20I%20Miss%20the%20Kids/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E17 Swamp Music",
+      "folder": "Dinosaurs.S03E17 Swamp Music",
+      "title": "S03E17 - Swamp Music",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E17 Swamp Music/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E17%20Swamp%20Music/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E17 Swamp Music/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E17%20Swamp%20Music/thumb.jpg",
+      "duration": 1391.96,
+      "durationLabel": "23:12",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 314.33,
+      "createdAt": "2026-12-22T07:39:59Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E17 Swamp Music/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E17%20Swamp%20Music/subs/default.vtt",
           "default": true
         }
       ]
