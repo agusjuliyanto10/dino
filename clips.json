@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T08:35:25Z",
-  "count": 59,
+  "generatedAt": "2026-12-22T08:41:04Z",
+  "count": 60,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1427,6 +1427,35 @@
           "label": "Default",
           "src": "Dinosaurs.S04E11 Variations on a Theme Park/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-3/main/Dinosaurs.S04E11%20Variations%20on%20a%20Theme%20Park/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S04E12 Working Girl",
+      "folder": "Dinosaurs.S04E12 Working Girl",
+      "title": "S04E12 - Working Girl",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-3",
+      "branch": "main",
+      "src": "Dinosaurs.S04E12 Working Girl/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-3/main/Dinosaurs.S04E12%20Working%20Girl/index.m3u8",
+      "thumbnail": "Dinosaurs.S04E12 Working Girl/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-3/main/Dinosaurs.S04E12%20Working%20Girl/thumb.jpg",
+      "duration": 1407.47,
+      "durationLabel": "23:27",
+      "segments": 141,
+      "fileCount": 145,
+      "sizeMB": 304.16,
+      "createdAt": "2026-12-22T08:35:58Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S04E12 Working Girl/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-3/main/Dinosaurs.S04E12%20Working%20Girl/subs/default.vtt",
           "default": true
         }
       ]
