@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T08:13:38Z",
-  "count": 55,
+  "generatedAt": "2026-12-22T08:18:40Z",
+  "count": 56,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1311,6 +1311,35 @@
           "label": "Default",
           "src": "Dinosaurs.S04E07 Changing Nature/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E07%20Changing%20Nature/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S04E08 Scent of a Reptile",
+      "folder": "Dinosaurs.S04E08 Scent of a Reptile",
+      "title": "S04E08 - Scent of a Reptile",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S04E08 Scent of a Reptile/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E08%20Scent%20of%20a%20Reptile/index.m3u8",
+      "thumbnail": "Dinosaurs.S04E08 Scent of a Reptile/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E08%20Scent%20of%20a%20Reptile/thumb.jpg",
+      "duration": 1408.47,
+      "durationLabel": "23:28",
+      "segments": 141,
+      "fileCount": 145,
+      "sizeMB": 289.17,
+      "createdAt": "2026-12-22T08:14:13Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S04E08 Scent of a Reptile/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E08%20Scent%20of%20a%20Reptile/subs/default.vtt",
           "default": true
         }
       ]
