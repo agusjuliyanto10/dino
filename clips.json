@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:44:24Z",
-  "count": 46,
+  "generatedAt": "2026-12-22T07:46:02Z",
+  "count": 47,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1050,6 +1050,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E19 If I Were a Tree/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E19%20If%20I%20Were%20a%20Tree/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E20 We Are Not Alone",
+      "folder": "Dinosaurs.S03E20 We Are Not Alone",
+      "title": "S03E20 - We Are Not Alone",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E20 We Are Not Alone/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E20%20We%20Are%20Not%20Alone/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E20 We Are Not Alone/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E20%20We%20Are%20Not%20Alone/thumb.jpg",
+      "duration": 1392.69,
+      "durationLabel": "23:13",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 284.04,
+      "createdAt": "2026-12-22T07:44:58Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E20 We Are Not Alone/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E20%20We%20Are%20Not%20Alone/subs/default.vtt",
           "default": true
         }
       ]
