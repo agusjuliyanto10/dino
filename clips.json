@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:49:22Z",
-  "count": 49,
+  "generatedAt": "2026-12-22T07:51:00Z",
+  "count": 50,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1137,6 +1137,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E22 The Clip Show II/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E22%20The%20Clip%20Show%20II/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S04E01 Monster Under the Bed",
+      "folder": "Dinosaurs.S04E01 Monster Under the Bed",
+      "title": "S04E01 - Monster Under the Bed",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S04E01 Monster Under the Bed/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E01%20Monster%20Under%20the%20Bed/index.m3u8",
+      "thumbnail": "Dinosaurs.S04E01 Monster Under the Bed/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E01%20Monster%20Under%20the%20Bed/thumb.jpg",
+      "duration": 1378.51,
+      "durationLabel": "22:59",
+      "segments": 138,
+      "fileCount": 142,
+      "sizeMB": 284.43,
+      "createdAt": "2026-12-22T07:49:53Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S04E01 Monster Under the Bed/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E01%20Monster%20Under%20the%20Bed/subs/default.vtt",
           "default": true
         }
       ]
