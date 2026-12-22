@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:20:41Z",
-  "count": 32,
+  "generatedAt": "2026-12-22T07:22:23Z",
+  "count": 33,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -644,6 +644,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E03 Network Genius/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E03%20Network%20Genius/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E04 The Discovery",
+      "folder": "Dinosaurs.S03E04 The Discovery",
+      "title": "S03E04 - The Discovery",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S03E04 The Discovery/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E04%20The%20Discovery/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E04 The Discovery/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E04%20The%20Discovery/thumb.jpg",
+      "duration": 1388.85,
+      "durationLabel": "23:09",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 315.71,
+      "createdAt": "2026-12-22T07:21:18Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E04 The Discovery/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E04%20The%20Discovery/subs/default.vtt",
           "default": true
         }
       ]
