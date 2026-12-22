@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:27:16Z",
-  "count": 36,
+  "generatedAt": "2026-12-22T07:28:53Z",
+  "count": 37,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -760,6 +760,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E08 License to Parent/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E08%20License%20to%20Parent/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E09 Charlene's Flat World",
+      "folder": "Dinosaurs.S03E09 Charlene's Flat World",
+      "title": "S03E09 - Charlene's Flat World",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E09 Charlene's Flat World/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E09%20Charlene%27s%20Flat%20World/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E09 Charlene's Flat World/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E09%20Charlene%27s%20Flat%20World/thumb.jpg",
+      "duration": 1387.45,
+      "durationLabel": "23:07",
+      "segments": 138,
+      "fileCount": 142,
+      "sizeMB": 287.15,
+      "createdAt": "2026-12-22T07:27:49Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E09 Charlene's Flat World/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E09%20Charlene%27s%20Flat%20World/subs/default.vtt",
           "default": true
         }
       ]
