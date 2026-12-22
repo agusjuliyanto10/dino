@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:33:18Z",
-  "count": 5,
+  "generatedAt": "2026-12-22T06:35:58Z",
+  "count": 6,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -104,6 +104,25 @@
       "fileCount": 142,
       "sizeMB": 158.99,
       "createdAt": "2026-12-22T06:32:26Z"
+    },
+    {
+      "id": "Dinosaurs.S02E01 The Golden Child",
+      "folder": "Dinosaurs.S02E01 The Golden Child",
+      "title": "S02E01 - The Golden Child",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S02E01 The Golden Child/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E01%20The%20Golden%20Child/index.m3u8",
+      "thumbnail": "Dinosaurs.S02E01 The Golden Child/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E01%20The%20Golden%20Child/thumb.jpg",
+      "duration": 1438.5,
+      "durationLabel": "23:58",
+      "segments": 144,
+      "fileCount": 147,
+      "sizeMB": 316.65,
+      "createdAt": "2026-12-22T06:33:53Z"
     }
   ],
   "sortOrder": "asc"
