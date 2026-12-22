@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:35:58Z",
-  "count": 6,
+  "generatedAt": "2026-12-22T06:39:19Z",
+  "count": 7,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -123,6 +123,25 @@
       "fileCount": 147,
       "sizeMB": 316.65,
       "createdAt": "2026-12-22T06:33:53Z"
+    },
+    {
+      "id": "Dinosaurs.S02E02 Family Challenge",
+      "folder": "Dinosaurs.S02E02 Family Challenge",
+      "title": "S02E02 - Family Challenge",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S02E02 Family Challenge/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E02%20Family%20Challenge/index.m3u8",
+      "thumbnail": "Dinosaurs.S02E02 Family Challenge/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E02%20Family%20Challenge/thumb.jpg",
+      "duration": 1407.47,
+      "durationLabel": "23:27",
+      "segments": 141,
+      "fileCount": 144,
+      "sizeMB": 290.26,
+      "createdAt": "2026-12-22T06:38:24Z"
     }
   ],
   "sortOrder": "asc"
