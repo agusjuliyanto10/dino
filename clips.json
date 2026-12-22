@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:54:34Z",
-  "count": 16,
+  "generatedAt": "2026-12-22T06:57:21Z",
+  "count": 17,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -313,6 +313,25 @@
       "fileCount": 144,
       "sizeMB": 287.46,
       "createdAt": "2026-12-22T06:53:08Z"
+    },
+    {
+      "id": "Dinosaurs.S02E12 Refrigerator Day",
+      "folder": "Dinosaurs.S02E12 Refrigerator Day",
+      "title": "S02E12 - Refrigerator Day",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S02E12 Refrigerator Day/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E12%20Refrigerator%20Day/index.m3u8",
+      "thumbnail": "Dinosaurs.S02E12 Refrigerator Day/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E12%20Refrigerator%20Day/thumb.jpg",
+      "duration": 1422.59,
+      "durationLabel": "23:43",
+      "segments": 143,
+      "fileCount": 146,
+      "sizeMB": 292.52,
+      "createdAt": "2026-12-22T06:55:09Z"
     }
   ],
   "sortOrder": "asc"
