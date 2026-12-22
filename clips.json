@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:42:41Z",
-  "count": 45,
+  "generatedAt": "2026-12-22T07:44:24Z",
+  "count": 46,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1021,6 +1021,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E18 Dirty Dancin'/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E18%20Dirty%20Dancin%27/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E19 If I Were a Tree",
+      "folder": "Dinosaurs.S03E19 If I Were a Tree",
+      "title": "S03E19 - If I Were a Tree",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E19 If I Were a Tree/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E19%20If%20I%20Were%20a%20Tree/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E19 If I Were a Tree/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E19%20If%20I%20Were%20a%20Tree/thumb.jpg",
+      "duration": 1393.26,
+      "durationLabel": "23:13",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 316.59,
+      "createdAt": "2026-12-22T07:43:17Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E19 If I Were a Tree/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E19%20If%20I%20Were%20a%20Tree/subs/default.vtt",
           "default": true
         }
       ]
