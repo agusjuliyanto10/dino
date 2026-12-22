@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:50:48Z",
-  "count": 14,
+  "generatedAt": "2026-12-22T06:52:34Z",
+  "count": 15,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -275,6 +275,25 @@
       "fileCount": 145,
       "sizeMB": 296.81,
       "createdAt": "2026-12-22T06:49:30Z"
+    },
+    {
+      "id": "Dinosaurs.S02E10 How to Pickup Girls",
+      "folder": "Dinosaurs.S02E10 How to Pickup Girls",
+      "title": "S02E10 - How to Pick Up Girls",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S02E10 How to Pickup Girls/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E10%20How%20to%20Pickup%20Girls/index.m3u8",
+      "thumbnail": "Dinosaurs.S02E10 How to Pickup Girls/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E10%20How%20to%20Pickup%20Girls/thumb.jpg",
+      "duration": 1410.94,
+      "durationLabel": "23:31",
+      "segments": 141,
+      "fileCount": 144,
+      "sizeMB": 303.82,
+      "createdAt": "2026-12-22T06:51:22Z"
     }
   ],
   "sortOrder": "asc"
