@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:45:44Z",
-  "count": 11,
+  "generatedAt": "2026-12-22T06:47:22Z",
+  "count": 12,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -218,6 +218,25 @@
       "fileCount": 142,
       "sizeMB": 274.51,
       "createdAt": "2026-12-22T06:44:38Z"
+    },
+    {
+      "id": "Dinosaurs.S02E07 When Food Goes Bad",
+      "folder": "Dinosaurs.S02E07 When Food Goes Bad",
+      "title": "S02E07 - When Food Goes Bad",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S02E07 When Food Goes Bad/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E07%20When%20Food%20Goes%20Bad/index.m3u8",
+      "thumbnail": "Dinosaurs.S02E07 When Food Goes Bad/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S02E07%20When%20Food%20Goes%20Bad/thumb.jpg",
+      "duration": 1420.39,
+      "durationLabel": "23:40",
+      "segments": 142,
+      "fileCount": 145,
+      "sizeMB": 300.66,
+      "createdAt": "2026-12-22T06:46:14Z"
     }
   ],
   "sortOrder": "asc"
