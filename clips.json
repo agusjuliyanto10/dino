@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:22:23Z",
-  "count": 33,
+  "generatedAt": "2026-12-22T07:23:57Z",
+  "count": 34,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -673,6 +673,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E04 The Discovery/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E04%20The%20Discovery/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E05 Little Boy Boo",
+      "folder": "Dinosaurs.S03E05 Little Boy Boo",
+      "title": "S03E05 - Little Boy Boo",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S03E05 Little Boy Boo/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E05%20Little%20Boy%20Boo/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E05 Little Boy Boo/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E05%20Little%20Boy%20Boo/thumb.jpg",
+      "duration": 1341.64,
+      "durationLabel": "22:22",
+      "segments": 134,
+      "fileCount": 138,
+      "sizeMB": 274.34,
+      "createdAt": "2026-12-22T07:22:57Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E05 Little Boy Boo/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E05%20Little%20Boy%20Boo/subs/default.vtt",
           "default": true
         }
       ]
