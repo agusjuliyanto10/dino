@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T07:23:57Z",
-  "count": 34,
+  "generatedAt": "2026-12-22T07:25:39Z",
+  "count": 35,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -702,6 +702,35 @@
           "label": "Default",
           "src": "Dinosaurs.S03E05 Little Boy Boo/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S03E05%20Little%20Boy%20Boo/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S03E07 Hungry for Love",
+      "folder": "Dinosaurs.S03E07 Hungry for Love",
+      "title": "S03E07 - Hungry for Love",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S03E07 Hungry for Love/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E07%20Hungry%20for%20Love/index.m3u8",
+      "thumbnail": "Dinosaurs.S03E07 Hungry for Love/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E07%20Hungry%20for%20Love/thumb.jpg",
+      "duration": 1391.16,
+      "durationLabel": "23:11",
+      "segments": 139,
+      "fileCount": 143,
+      "sizeMB": 310.31,
+      "createdAt": "2026-12-22T07:24:32Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S03E07 Hungry for Love/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S03E07%20Hungry%20for%20Love/subs/default.vtt",
           "default": true
         }
       ]
