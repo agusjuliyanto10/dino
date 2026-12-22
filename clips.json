@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T06:30:55Z",
-  "count": 3,
+  "generatedAt": "2026-12-22T06:32:03Z",
+  "count": 4,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -66,6 +66,25 @@
       "fileCount": 146,
       "sizeMB": 152.62,
       "createdAt": "2026-12-22T06:30:15Z"
+    },
+    {
+      "id": "Dinosaurs.S01E04 High Noon",
+      "folder": "Dinosaurs.S01E04 High Noon",
+      "title": "S01E04 - High Noon",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-1",
+      "branch": "main",
+      "src": "Dinosaurs.S01E04 High Noon/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S01E04%20High%20Noon/index.m3u8",
+      "thumbnail": "Dinosaurs.S01E04 High Noon/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-1/main/Dinosaurs.S01E04%20High%20Noon/thumb.jpg",
+      "duration": 1426.7,
+      "durationLabel": "23:47",
+      "segments": 142,
+      "fileCount": 145,
+      "sizeMB": 158.55,
+      "createdAt": "2026-12-22T06:31:16Z"
     }
   ],
   "sortOrder": "asc"
