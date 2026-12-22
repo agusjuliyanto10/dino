@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino/main/",
     "githubUrl": "https://github.com/agusjuliyanto10/dino"
   },
-  "generatedAt": "2026-12-22T08:18:40Z",
-  "count": 56,
+  "generatedAt": "2026-12-22T08:23:22Z",
+  "count": 57,
   "clips": [
     {
       "id": "Dinosaurs.S01E01 The Mighty Megalosaurus",
@@ -1340,6 +1340,35 @@
           "label": "Default",
           "src": "Dinosaurs.S04E08 Scent of a Reptile/subs/default.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E08%20Scent%20of%20a%20Reptile/subs/default.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Dinosaurs.S04E09 Earl and Pearl",
+      "folder": "Dinosaurs.S04E09 Earl and Pearl",
+      "title": "S04E09 - Earl and Pearl",
+      "description": "",
+      "tags": [],
+      "repo": "agusjuliyanto10/dino-data-2",
+      "branch": "main",
+      "src": "Dinosaurs.S04E09 Earl and Pearl/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E09%20Earl%20and%20Pearl/index.m3u8",
+      "thumbnail": "Dinosaurs.S04E09 Earl and Pearl/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E09%20Earl%20and%20Pearl/thumb.jpg",
+      "duration": 1407.47,
+      "durationLabel": "23:27",
+      "segments": 141,
+      "fileCount": 145,
+      "sizeMB": 317.68,
+      "createdAt": "2026-12-22T08:19:16Z",
+      "subtitles": [
+        {
+          "id": "default",
+          "lang": "und",
+          "label": "Default",
+          "src": "Dinosaurs.S04E09 Earl and Pearl/subs/default.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/agusjuliyanto10/dino-data-2/main/Dinosaurs.S04E09%20Earl%20and%20Pearl/subs/default.vtt",
           "default": true
         }
       ]
